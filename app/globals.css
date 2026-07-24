@@ -34,7 +34,6 @@ section{padding:68px 0 82px;border-top:1px solid var(--line)}
 .page{padding:64px 0 95px}
 .breadcrumbs{font-size:.84rem;color:var(--muted);margin-bottom:22px}
 .page h1{font-size:clamp(2.6rem,5vw,4.6rem);text-align:center}
-.lead{max-width:760px;text-align:center;color:var(--muted);margin:0 auto 42px}
 .book-layout{display:grid;grid-template-columns:320px 1fr;gap:62px;align-items:start}
 .book-layout .book-cover{position:static;display:block}
 .download{display:block;border:1px solid var(--ink);padding:11px 16px;text-align:center;margin-top:18px}
@@ -593,13 +592,80 @@ body:has(.admin-shell) main{
 
 
 /* Criticism archive */
-.criticism-header{max-width:760px;margin-bottom:46px}
-.criticism-list{display:grid;gap:0;border-top:1px solid var(--line)}
-.criticism-list article{border-bottom:1px solid var(--line)}
-.criticism-list a{display:block;padding:28px 0}
-.criticism-list h2{margin:0 0 8px;font-size:1.5rem}
-.criticism-list p{margin:0 0 10px;color:var(--muted)}
-.criticism-list div{font-size:.86rem;color:var(--muted)}
+.criticism-header{
+    max-width:760px;
+    margin:0 auto 58px;
+    text-align:center;
+}
+
+.criticism-divider{
+    display:flex;
+    justify-content:center;
+    margin-top:26px;
+}
+
+.criticism-divider span{
+    width:64px;
+    height:2px;
+    background:var(--accent);
+    border-radius:999px;
+}
+
+.criticism-list{
+    display:grid;
+    gap:28px;
+}
+
+.criticism-item{
+    background:#fff;
+    border:1px solid var(--line);
+    border-radius:18px;
+    transition:.25s ease;
+}
+
+.criticism-item:hover{
+    border-color:var(--accent);
+    transform:translateY(-2px);
+}
+
+.criticism-link{
+    display:block;
+    padding:34px;
+    text-decoration:none;
+}
+
+.criticism-link h2{
+    margin:0 0 12px;
+    font-size:1.45rem;
+    font-weight:600;
+    line-height:1.7;
+}
+
+.subtitle{
+    margin:0;
+    color:var(--muted);
+    line-height:2;
+}
+
+.meta{
+    margin-top:22px;
+    color:var(--muted);
+    font-size:.95rem;
+}
+
+.meta .dot{
+    margin:0 8px;
+    color:var(--accent);
+}
+
+.lead{
+    max-width:720px;
+    margin:18px auto 0;
+    text-align:center;
+    color:var(--muted);
+    line-height:2;
+}
+
 .criticism-page{max-width:820px;padding-top:50px;padding-bottom:90px}
 .criticism-article-header{margin:42px 0 44px;border-bottom:1px solid var(--line);padding-bottom:30px}
 .criticism-article-header h1{margin-bottom:12px}
