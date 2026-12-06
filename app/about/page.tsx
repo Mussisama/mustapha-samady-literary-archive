@@ -6,7 +6,7 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "درباره مصطفی صمدی",
-  description: "مصطفی صمدی، شاعر و نویسنده معاصر افغانستان و آرشیو رسمی آثار منتشرشده او.",
+  description: "مصطفی صمدی، شاعر و نویسنده معاصر افغانستان و آرشیو آثار منتشرشده او.",
   alternates: { canonical: "/about" },
   openGraph: { title: "درباره مصطفی صمدی", description: "شاعر و نویسنده معاصر افغانستان، ساکن برلین.", url: "/about" },
 };
@@ -22,7 +22,7 @@ export default function AboutPage() {
     <div className="breadcrumbs"><Link href="/">خانه</Link> / درباره من</div>
     <header className="about-hero"><div className="eyebrow">آرشیو رسمی</div><h1>مصطفی صمدی</h1><p>شاعر و نویسنده معاصر افغانستان</p></header>
     <div className="about-copy">
-      <p>این وب‌سایت آرشیو رسمی آثار ادبی مصطفی صمدی است.</p>
+      <p>این وب‌سایت آرشیو آثار ادبی مصطفی صمدی است.</p>
       <p>تمامی کتاب‌ها، شعرها و نوشته‌های منتشرشده در این آرشیو به‌صورت رایگان و برای استفاده ادبی و پژوهشی در دسترس عموم قرار گرفته‌اند.</p>
       <p className="about-location">Berlin, Germany</p>
     </div>
