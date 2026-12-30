@@ -913,3 +913,11 @@ body:has(.admin-shell) main{
 .poem-list .criticism-link h2{font-size:1.2rem;margin-bottom:6px}
 .poem-list .subtitle{line-height:1.9;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .poem-list .meta{margin-top:10px;font-size:.85rem;color:var(--accent)}
+
+/* Poem groups by book */
+.poem-groups{max-width:860px;margin:0 auto;display:grid;gap:14px}
+.poem-group-head{width:100%;display:flex;justify-content:space-between;align-items:center;gap:20px;background:var(--card);border:1px solid var(--line);padding:20px 26px;font:inherit;cursor:pointer;color:var(--ink);transition:.25s}
+.poem-group-head:hover{border-color:var(--accent)}
+.poem-group-title{font-family:Georgia,"Times New Roman",serif;font-size:1.3rem;font-weight:600}
+.poem-group-meta{color:var(--accent);font-size:.92rem;white-space:nowrap}
+.poem-group .poem-list{margin-top:14px}
