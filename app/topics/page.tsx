@@ -17,7 +17,7 @@ export default function TopicsPage() {
       <p className="lead">شعرها را بر اساس موضوع و پیوندهای معنایی بخوانید.</p>
 
       <div className="topic-grid topic-grid-public">
-        {topics.map((topic) => {
+        {topics.filter((topic) => poemsForTopic(topic.slug).length < 150).map((topic) => {
           const count = poemsForTopic(topic.slug).length;
           return (
             <Link className="topic-card" href={`/topics/${topic.slug}`} key={topic.slug}>
