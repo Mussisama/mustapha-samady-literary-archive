@@ -875,3 +875,8 @@ body:has(.admin-shell) main{
 .footer-note-final{line-height:1.9}
 .footer-note-final p{margin:0}
 .footer-bottom-final{margin-top:22px;padding-top:12px}
+
+/* German page compact spacing */
+.de-section{margin-top:36px;padding-top:28px}
+.de-contact{margin-top:36px;padding-top:28px}
+.de-page{padding-bottom:48px}
