@@ -926,3 +926,4 @@ body:has(.admin-shell) main{
 .poem-groups{gap:4px}
 .poem-group-head{padding:9px 20px}
 .poem-group-title{font-size:1.15rem}
+.poem-group{padding:0;border:none}
