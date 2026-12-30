@@ -12,10 +12,10 @@ export default function ContactPage() {
   return <div className="page container about-page">
     <div className="breadcrumbs"><Link href="/">خانه</Link> / تماس</div>
     <header className="about-hero"><div className="eyebrow">تماس</div><h1>تماس با مصطفی صمدی</h1><p>شاعر و نویسنده، برلین</p></header>
-    <div className="about-copy">
-      <p>برای دعوت به شعرخوانی، ترجمه آثار، نقد و پژوهش، انتشار و همکاری ادبی می‌توانید از راه ایمیل در تماس باشید:</p>
-      <p><a href="mailto:mustapha.samady@yahoo.com">mustapha.samady@yahoo.com</a></p>
-      <p dir="ltr" lang="de">Für Lesungen, Übersetzungen, Kritik und literarische Zusammenarbeit erreichen Sie Mustapha Samady per E-Mail: <a href="mailto:mustapha.samady@yahoo.com">mustapha.samady@yahoo.com</a></p>
+    <div className="about-copy" style={{textAlign:"center"}}>
+      <p>برای دعوت به شعرخوانی، ترجمه آثار، نقد و پژوهش، انتشار و همکاری ادبی می‌توانید از راه ایمیل در تماس باشید.</p>
+      <p><a className="contact-mail" href="mailto:mustapha.samady@yahoo.com">mustapha.samady@yahoo.com</a></p>
+      <p dir="ltr" lang="de">Für Lesungen, Übersetzungen, Kritik und literarische Zusammenarbeit erreichen Sie Mustapha Samady per E-Mail.</p>
       <p className="about-location">Berlin, Germany</p>
     </div>
   </div>;

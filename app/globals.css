@@ -957,3 +957,19 @@ body:has(.admin-shell) main{
 /* Books grid compact */
 .books-grid{gap:30px 28px;margin-top:36px}
 .book-card h3{margin-top:12px}
+
+/* Unified identity */
+.criticism-item{background:transparent;border:none;border-bottom:1px solid var(--line);border-radius:0}
+.criticism-list{gap:0;border-top:1px solid var(--line)}
+.criticism-item:hover{transform:none;border-color:var(--line)}
+.criticism-link{padding:20px 6px}
+.criticism-link:hover{padding-right:14px}
+.poem-list .criticism-item{border-bottom:1px solid var(--line)}
+.poem-group-head{background:transparent}
+.footer-nav-final{flex-wrap:nowrap;gap:6px 16px}
+@media(max-width:900px){.footer-nav-final{flex-wrap:wrap}}
+.hero{padding:48px 0 40px}
+section{padding:48px 0 56px}
+.poem-page{padding:48px 0 64px}
+.contact-mail{display:inline-block;border:1px solid var(--ink);padding:12px 28px;margin-top:18px;transition:.25s}
+.contact-mail:hover{background:var(--ink);color:var(--paper)}
