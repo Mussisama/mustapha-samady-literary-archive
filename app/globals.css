@@ -934,3 +934,9 @@ body:has(.admin-shell) main{
 .criticism-link h2{font-size:1.2rem;margin-bottom:6px}
 .criticism-list .subtitle{line-height:1.9}
 .criticism-list .meta{margin-top:10px;font-size:.88rem}
+
+/* Topics compact */
+.topic-grid{gap:14px}
+.topic-card{padding:18px 22px}
+.topic-card h3{font-size:1.15rem}
+.topic-card p{line-height:1.9}
