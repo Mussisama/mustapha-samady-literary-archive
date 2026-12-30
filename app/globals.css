@@ -940,3 +940,7 @@ body:has(.admin-shell) main{
 .topic-card{padding:18px 22px}
 .topic-card h3{font-size:1.15rem}
 .topic-card p{line-height:1.9}
+.topic-card{display:flex;flex-direction:column}
+.topic-card span{margin-top:auto;padding-top:14px;color:var(--accent);font-size:.9rem}
+.topic-card:hover{border-color:var(--accent);transform:translateY(-3px);box-shadow:0 12px 26px rgba(35,27,20,.08)}
+.topic-card{transition:.25s}
