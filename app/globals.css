@@ -927,3 +927,10 @@ body:has(.admin-shell) main{
 .poem-group-head{padding:9px 20px}
 .poem-group-title{font-size:1.15rem}
 .poem-group{padding:0;border:none}
+
+/* Criticism list compact */
+.criticism-list{gap:14px;max-width:860px;margin:0 auto}
+.criticism-link{padding:20px 26px}
+.criticism-link h2{font-size:1.2rem;margin-bottom:6px}
+.criticism-list .subtitle{line-height:1.9}
+.criticism-list .meta{margin-top:10px;font-size:.88rem}
