@@ -880,3 +880,11 @@ body:has(.admin-shell) main{
 .de-section{margin-top:36px;padding-top:28px}
 .de-contact{margin-top:36px;padding-top:28px}
 .de-page{padding-bottom:48px}
+
+/* Poem search */
+.poem-search{display:flex;gap:12px;align-items:center;justify-content:center;flex-wrap:wrap;margin:8px auto 34px;max-width:760px}
+.poem-search input,.poem-search select{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);padding:10px 16px;border-radius:2px}
+.poem-search input{flex:1;min-width:220px}
+.poem-search input:focus,.poem-search select:focus{outline:1px solid var(--accent)}
+.poem-count{color:var(--muted);font-size:.9rem}
+.poem-empty{text-align:center;color:var(--muted);padding:40px 0}

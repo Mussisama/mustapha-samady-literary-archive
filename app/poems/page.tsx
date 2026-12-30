@@ -1,58 +1,35 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { poems } from "@/lib/data";
+import { PoemSearch } from "@/components/PoemSearch";
 
 export const metadata: Metadata = {
   title: "شعرها",
   description: "آرشیو کامل شعرهای مصطفی صمدی.",
-  alternates: {
-    canonical: "/poems",
-  },
+  alternates: { canonical: "/poems" },
 };
 
 export default function PoemsPage() {
   const publishedPoems = poems
     .filter((poem) => poem.status === "published")
-    .sort((a, b) => a.order - b.order);
-
+    .sort((a, b) => a.order - b.order)
+    .map((poem) => ({
+      id: poem.id,
+      title: poem.displayTitle || poem.title,
+      excerpt: poem.excerpt,
+      bookTitle: poem.bookTitle,
+      bookSlug: poem.bookSlug,
+      slug: poem.slug,
+    }));
   return (
     <main className="page container">
-      <div className="breadcrumbs">
-        <Link href="/">خانه</Link> / شعرها
-      </div>
-
+      <div className="breadcrumbs"><Link href="/">خانه</Link> / شعرها</div>
       <header className="criticism-header">
         <h1>شعرها</h1>
-
-        <p className="lead">
-          آرشیو کامل شعرهای منتشرشده مصطفی صمدی
-        </p>
-
-        <div className="criticism-divider">
-          <span />
-        </div>
+        <p className="lead">آرشیو کامل شعرهای منتشرشده مصطفی صمدی</p>
+        <div className="criticism-divider"><span /></div>
       </header>
-
-      <section className="criticism-list">
-        {publishedPoems.map((poem) => (
-          <article key={poem.id} className="criticism-item">
-            <Link
-              href={`/books/${poem.bookSlug}/${poem.slug}`}
-              className="criticism-link"
-            >
-              <h2>{poem.displayTitle || poem.title}</h2>
-
-              <p className="subtitle">
-                {poem.excerpt}
-              </p>
-
-              <p className="meta">
-                {poem.bookTitle}
-              </p>
-            </Link>
-          </article>
-        ))}
-      </section>
+      <PoemSearch poems={publishedPoems} />
     </main>
   );
 }
