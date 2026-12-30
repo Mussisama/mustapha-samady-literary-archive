@@ -921,3 +921,5 @@ body:has(.admin-shell) main{
 .poem-group-title{font-family:Georgia,"Times New Roman",serif;font-size:1.3rem;font-weight:600}
 .poem-group-meta{color:var(--accent);font-size:.92rem;white-space:nowrap}
 .poem-group .poem-list{margin-top:14px}
+.poem-groups{gap:8px}
+.poem-group-head{padding:14px 22px}
