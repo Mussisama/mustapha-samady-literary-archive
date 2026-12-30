@@ -35,6 +35,7 @@ export default function GermanPage() {
   return <div className="page container de-page" dir="ltr" lang="de">
     <div className="breadcrumbs"><Link href="/">خانه</Link> / Deutsch</div>
     <header className="about-hero"><div className="eyebrow">Digitales Literaturarchiv</div><h1>Mustapha Samady</h1><p>Afghanischer Dichter und Autor in Berlin</p></header>
+    <figure className="author-photo"><img src="http://dirk-skiba-fotografie.de/content/2-authors-by-country/1-afghanistan/7-mustapha-samady/0l8a5394.jpg" alt="Mustapha Samady" loading="lazy" /><figcaption>Foto: Dirk Skiba, Berlin 2022</figcaption></figure>
     <div className="de-intro">
       <p>Mustapha Samady wurde 1991 in Herat, Afghanistan, geboren. Er studierte Makroökonomie an der Universität Herat und Online-Kommunikation an der Hochschule Anhalt. Er lebt in Berlin.</p>
       <p>Seine Gedichte kreisen um Krieg und Fundamentalismus, Frauen, Migration und die Sprache selbst. Diese Website ist sein offizielles literarisches Archiv: Alle Bücher und Texte sind hier kostenlos im persischen Original zugänglich.</p>
