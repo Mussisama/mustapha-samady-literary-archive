@@ -25,7 +25,7 @@ export function PoemSearch({ poems }: { poems: PoemItem[] }) {
         </select>
         <span className="poem-count">{results.length} متن</span>
       </div>
-      <section className="criticism-list">
+      <section className="criticism-list poem-list">
         {results.map((poem) => (
           <article key={poem.id} className="criticism-item">
             <Link href={`/books/${poem.bookSlug}/${poem.slug}`} className="criticism-link">
