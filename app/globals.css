@@ -862,3 +862,16 @@ body:has(.admin-shell) main{
   .de-works li{flex-direction:column;gap:4px}
   .de-works .de-meta{text-align:left;white-space:normal}
 }
+
+/* Footer compact */
+.site-footer{padding:30px 0 16px}
+.footer-grid-final{gap:32px;align-items:center}
+.footer-column{min-height:auto}
+.footer-nav-final{min-height:auto;flex-direction:row;flex-wrap:wrap;gap:8px 22px;padding:6px 24px;line-height:1.6}
+.footer-nav-final a{white-space:nowrap}
+.footer-brand-final h3{font-size:1.55rem}
+.footer-role{margin-top:6px}
+.footer-place{margin-top:6px}
+.footer-note-final{line-height:1.9}
+.footer-note-final p{margin:0}
+.footer-bottom-final{margin-top:22px;padding-top:12px}
