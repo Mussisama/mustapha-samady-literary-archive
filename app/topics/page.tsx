@@ -16,11 +16,11 @@ export default function TopicsPage() {
       <h1>موضوع‌ها</h1>
       <p className="lead">شعرها را بر اساس موضوع و پیوندهای معنایی بخوانید.</p>
 
-      <div className="topic-grid topic-grid-public">
+      <div className="topic-list">
         {topics.filter((topic) => poemsForTopic(topic.slug).length < 150).map((topic) => {
           const count = poemsForTopic(topic.slug).length;
           return (
-            <Link className="topic-card" href={`/topics/${topic.slug}`} key={topic.slug}>
+            <Link className="topic-row" href={`/topics/${topic.slug}`} key={topic.slug}>
               <h3>{topic.title}</h3>
               <p>{topic.description}</p>
               <span>{count} شعر</span>
