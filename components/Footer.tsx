@@ -24,6 +24,8 @@ export function Footer() {
           <Link href="/criticism">نقد و نظر</Link>
           <Link href="/topics">موضوع‌ها</Link>
           <Link href="/about">درباره من</Link>
+          <Link href="/contact">تماس</Link>
+          <Link href="/impressum">Impressum</Link>
         </div>
 
         {/* RIGHT */}
