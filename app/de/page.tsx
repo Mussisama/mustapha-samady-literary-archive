@@ -47,6 +47,15 @@ export default function GermanPage() {
       <ul className="de-poems">{poems.map(([title, url]) => <li key={title}><a href={url} target="_blank" rel="noreferrer">{title}<span>LYRIKLINE ↗</span></a></li>)}</ul>
       <p className="de-note" style={{marginTop:26}}><a href="https://www.lyrikline.org/de/autoren/mustapha-samady" target="_blank" rel="noreferrer">Alle Gedichte bei lyrikline.org ↗</a></p>
     </section>
+    <section className="de-section" aria-labelledby="gedichte-en"><h2 id="gedichte-en">Gedichte auf Englisch</h2>
+      <p className="de-note">Englische Übersetzungen bei Poetry International</p>
+      <ul className="de-poems">
+        <li><a href="https://www.poetryinternational.com/en/poets-poems/poems/poem/103-28739_Frame" target="_blank" rel="noreferrer">Frame<span>POETRY INTERNATIONAL ↗</span></a></li>
+        <li><a href="https://www.poetryinternational.com/en/poets-poems/poems/poem/103-28740_World" target="_blank" rel="noreferrer">World<span>POETRY INTERNATIONAL ↗</span></a></li>
+        <li><a href="https://www.poetryinternational.com/en/poets-poems/poems/poem/103-28741_Knock-Knock" target="_blank" rel="noreferrer">Knock Knock<span>POETRY INTERNATIONAL ↗</span></a></li>
+      </ul>
+      <p className="de-note" style={{marginTop:26}}><a href="https://www.poetryinternational.com/en/poets-poems/poets/poet/102-28738_Samady" target="_blank" rel="noreferrer">Mustapha Samady bei Poetry International ↗</a></p>
+    </section>
     <div className="de-contact">
       <p>Für Lesungen, Übersetzungen, Kritik und literarische Zusammenarbeit: <a href="mailto:mustapha.samady@yahoo.com">mustapha.samady@yahoo.com</a></p>
       <p className="about-location">Berlin, Germany</p>
