@@ -923,3 +923,6 @@ body:has(.admin-shell) main{
 .poem-group .poem-list{margin-top:14px}
 .poem-groups{gap:8px}
 .poem-group-head{padding:14px 22px}
+.poem-groups{gap:4px}
+.poem-group-head{padding:9px 20px}
+.poem-group-title{font-size:1.15rem}
